@@ -1,0 +1,31 @@
+career,category,required_skills,education_level,experience_level,average_salary_usd,job_outlook,work_environment,interests,description
+Software Engineer,Technology,Python;Java;Algorithms;Data Structures,Bachelor,Mid,110000,High,Office/Remote,Programming;Problem Solving,Develops and maintains software applications and systems
+Data Scientist,Technology,Python;Machine Learning;Statistics;SQL,Master,Mid,120000,High,Office/Remote,Data Analysis;AI,Analyzes complex data to extract insights and build predictive models
+Web Developer,Technology,HTML;CSS;JavaScript;React,Bachelor,Entry,75000,High,Remote/Office,Design;Coding,Builds and maintains websites and web apps
+Cybersecurity Analyst,Technology,Networking;Security Tools;Python,Bachelor,Mid,105000,High,Office/Remote,Security;Problem Solving,Protects systems from cyber threats
+AI Engineer,Technology,Python;Deep Learning;NLP;TensorFlow,Master,Mid,130000,Very High,Office/Remote,AI;Innovation,Builds AI systems and intelligent applications
+Doctor,Healthcare,Medical Knowledge;Diagnosis;Communication,Doctorate,Senior,200000,High,Hospital,Helping People;Science,Diagnoses and treats patients
+Nurse,Healthcare,Patient Care;Medical Knowledge;Communication,Bachelor,Entry,70000,High,Hospital,Helping People,Provides care and support to patients
+Pharmacist,Healthcare,Pharmacology;Attention to Detail,Doctorate,Mid,115000,Medium,Pharmacy,Science;Healthcare,Dispenses medications and advises patients
+Civil Engineer,Engineering,AutoCAD;Mathematics;Project Management,Bachelor,Mid,90000,High,Field/Office,Construction;Design,Designs infrastructure projects
+Mechanical Engineer,Engineering,Design;CAD;Problem Solving,Bachelor,Mid,95000,High,Office/Field,Machines;Engineering,Designs mechanical systems
+Electrical Engineer,Engineering,Circuit Design;Matlab;Problem Solving,Bachelor,Mid,98000,High,Office/Field,Electronics,Designs electrical systems
+Teacher,Education,Communication;Subject Knowledge,Bachelor,Entry,50000,Medium,School,Teaching;Helping Others,Educates students in schools
+Professor,Education,Research;Teaching;Writing,PhD,Senior,90000,Medium,University,Research;Education,Teaches and conducts academic research
+Graphic Designer,Creative,Photoshop;Illustrator;Creativity,Bachelor,Entry,60000,Medium,Remote/Office,Design;Art,Creates visual content
+Content Writer,Creative,Writing;SEO;Research,Bachelor,Entry,55000,High,Remote,Writing;Creativity,Writes articles and online content
+Digital Marketer,Marketing,SEO;Social Media;Analytics,Bachelor,Mid,70000,High,Remote/Office,Marketing;Creativity,Promotes brands online
+Sales Manager,Business,Communication;Negotiation;Leadership,Bachelor,Mid,85000,Medium,Office,Sales;Management,Leads sales teams and strategies
+Accountant,Finance,Accounting;Excel;Attention to Detail,Bachelor,Mid,70000,Medium,Office,Finance;Numbers,Manages financial records
+Financial Analyst,Finance,Excel;Finance;Data Analysis,Bachelor,Mid,85000,High,Office,Finance;Analysis,Analyzes financial data for decisions
+Lawyer,Legal,Legal Knowledge;Research;Communication,Doctorate,Senior,140000,Medium,Office/Court,Law;Debate,Represents clients in legal matters
+HR Manager,Business,Communication;Management;Recruitment,Bachelor,Mid,80000,Medium,Office,People;Management,Manages hiring and employee relations
+Entrepreneur,Business,Leadership;Risk Taking;Strategy,None,Varies,Varies,Flexible,Innovation;Business,Starts and runs businesses
+Pilot,Aviation,Flying Skills;Navigation;Focus,Bachelor,Mid,150000,Medium,Aircraft,Travel;Aviation,Operates aircraft safely
+Architect,Engineering,Design;AutoCAD;Creativity,Bachelor,Mid,90000,Medium,Office/Field,Design;Buildings,Designs buildings and structures
+Psychologist,Healthcare,Counseling;Analysis;Communication,Master,Mid,85000,High,Clinic,Helping People;Mind,Studies and treats mental health
+Journalist,Media,Writing;Research;Communication,Bachelor,Entry,60000,Medium,Field/Office,News;Writing,Reports news and stories
+Game Developer,Technology,C++;Unity;Game Design,Bachelor,Mid,95000,High,Office/Remote,Gaming;Programming,Develops video games
+UX/UI Designer,Technology,Design;Figma;User Research,Bachelor,Mid,85000,High,Remote/Office,Design;User Experience,Designs user interfaces
+DevOps Engineer,Technology,AWS;Docker;CI/CD;Linux,Bachelor,Mid,115000,Very High,Remote/Office,Automation;Systems,Manages deployment pipelines
+Blockchain Developer,Technology,Solidity;Cryptography;Python,Bachelor,Mid,125000,High,Remote,Blockchain;Programming,Builds decentralized apps
