@@ -6,24 +6,7 @@ import os
 import pickle
 import streamlit as st
 from utils.preprocess import preprocess_text
-from PyPDF2 import PdfReader
-from docx import Document
-from skills_database import SKILLS_DB
 
-
-#-------------- Skill Extraction Function ----------------
-
-def extract_skills(text):
-    text = text.lower()
-    found_skills = set()
-    for skill in SKILLS_DB:
-        pattern = r"\b" + re.escape(skill) + r"\b"
-
-        if re.search(pattern, text):
-            found_skills.add(skill)
-
-    return " ".join(found_skills)
-    
 
 #----------------- Page Configuration --------------------
 
@@ -88,58 +71,8 @@ st.sidebar.markdown("""
 ### Features
 - Career Prediction
 - Skill Analysis
-- Resume Upload
 - AI Suggestions
 """)
-
-#----------------- RESUME Upload Section -----------------
-
-st.subheader("Upload Resume")
-
-uploaded_file = st.file_uploader("Upload your resume", type=["pdf", "docx", "txt"])
-
-resume_text = ""
-
-if uploaded_file is not None:
-
-    # TXT File
-    if uploaded_file.type == "text/plain":
-        resume_text = uploaded_file.read().decode("utf-8")
-    
-    # PDF File
-    elif uploaded_file.type == "application/pdf":
-        pdf_reader = PdfReader(uploaded_file)
-
-        for page in pdf_reader.pages:
-            resume_text += page.extract_text()
-
-    # DOCX File
-    elif uploaded_file.type == "application/vnd.openxmlformats-officedocument.wordprocessingml.document":
-
-        doc = Document(uploaded-file)
-
-        for para in doc.paragraphs:
-            resume_text += para.text + "\n"
-
-    # Automatically put extracted text into textbox
-    st.session_state.skills = resume_text 
-
-    st.success("Resume Uploaded successfully!")
-
-    # ------ Auto Prediction -------
-
-    clean_text = preprocess_text(resume_text)
-
-    vectorized_input = vectorizer.transform([clean_text])
-
-    prediction = model.predict(vectorized_input)[0]
-
-    st.success(f"Suggested Career : {prediction}")
-
-   # Show extracted text
-
-    with st.expander("View Extracted Resume Text"):
-        st.write(resume_text[:3000])
 
 
 #----------------- Main Header -----------------
@@ -166,14 +99,11 @@ def clear_text():
 #----------------- Text Area ------------------
 
 user_input = st.text_area(
-    "Enter your skills or upload resume",
-    value=st.session_state.skills,
-    key="skills_box",
+    "Enter your skills:",
+    key="skills",
     height=250
 )
 
-# Update session state
-st.session_state.skills = user_input
 
 
 #-------------- Buttons ----------------
