@@ -50,3 +50,10 @@ Future Improvements
 	• Resume upload feature (PDF parsing) 
 	• Multi-career recommendation system 
 	• Job recommendation API integration
+
+
+Author
+
+Romaisa Tahir
+AI / ML Developer
+(Python | Machine Learning | Deep Learning | AI Projects)
